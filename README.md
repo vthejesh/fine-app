@@ -1,5 +1,4 @@
-# fine-app
-
+# fine-apps
 and also we can track them
 
 git add . 
